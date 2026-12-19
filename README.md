@@ -1,4 +1,4 @@
-# Labradorlabs
+# Labrador Labs
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Labradorlabs is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Labrador Labs provides open‑source software supply chain management and security solutions. Their platform offers deep vulnerability analysis, AI‑driven data verification, and patch prioritization to help organizations detect and remediate security issues in source code, binaries, and containers. The service supports both cloud and on‑premise deployments, ensuring hash‑encrypted analysis and real‑time updates while maintaining code privacy. Labrador Labs aims to improve software integrity across the development lifecycle with comprehensive reporting and integration capabilities.
 
-**Areas:** Company
+**Areas:** Company · SoftwareSupplyChain · Security · OpenSource · DevOps
 
-## Labradorlabs on APIs.io
+## Labrador Labs on APIs.io
 
-Everything profiled for Labradorlabs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/labradorlabs/](https://apis.io/providers/labradorlabs/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Labrador Labs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/labradorlabs/](https://apis.io/providers/labradorlabs/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (1)
 
@@ -84,35 +84,35 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Labradorlabs Domain Security](https://apis.io/security/labradorlabs/labradorlabs-domain-security/)
+- [Labrador Labs Domain Security](https://apis.io/security/labradorlabs/labradorlabs-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://equityzen.com/company/labradorlabs)
+- [Website](https://www.labradorlabs.ai)
 
 ## API Evangelist rating
 
-**Kin Score 1.3** — minimal · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 3.6** — minimal · rubric 0.30.0 · scored 2026-12-19
 
 | Facet | Score |
 |---|---|
-| Discoverability | 35.7 |
+| Discoverability | 58.9 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 0.0 |
 | Access clarity | 0.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 0.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -144,7 +144,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Labradorlabs: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Labrador Labs: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
